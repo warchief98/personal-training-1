@@ -1,0 +1,17 @@
+@use "variables";
+
+@each $size-key, $size-value in variables.$font-sizes {
+  /* base */
+  .fz-#{$size-key} {
+    font-size: $size-value;
+  }
+
+  /* responsive */
+  @each $bp-name, $bp-value in variables.$breakpoints {
+    @media (min-width: $bp-value) {
+      .#{$bp-name}\:fz-#{$size-key} {
+        font-size: $size-value;
+      }
+    }
+  }
+}

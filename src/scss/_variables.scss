@@ -1,0 +1,32 @@
+// __________________________COLORS
+$color-1: #e63946;
+$color-2: #1d3557;
+$color-3: #f1c40f;
+$color-4: #f8f9fa;
+// __________________________font-size
+$font-sizes: (
+  11: 11px,
+  12: 12px,
+  14: 14px,
+  16: 16px,
+  18: 18px,
+  20: 20px,
+  22: 22px,
+  24: 24px,
+  26: 26px,
+  28: 28px,
+  30: 30px,
+  32: 32px,
+  34: 34px,
+  36: 36px,
+  46: 46px,
+);
+
+// _____________BreackPoints
+$breakpoints: (
+  xs: 360px,
+  sm: 480px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px,
+);

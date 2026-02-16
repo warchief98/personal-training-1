@@ -1,0 +1,22 @@
+// ====================
+// VARIABLES & MIXINS & UTILS
+// ====================
+@use "./variables";
+@use "./mixins";
+@use "./utilities";
+
+// ====================
+// FONTS
+// ====================
+@use "./fonts";
+
+// ====================
+// BASE STYLES
+// ====================
+@use "./base";
+
+// ====================
+// MAIN STYLES
+// ====================
+@use "./components/hero";
+@use "./components/nav";

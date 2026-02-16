@@ -1,0 +1,50 @@
+.menu-wrapper {
+  display: flex;
+  background-color: transparent;
+  z-index: 10;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  transition: background-color 0.3s ease;
+
+  .logo-container {
+    flex: 0 0 20%;
+  }
+
+  .navigator {
+    flex: 0 0 60%;
+    display: flex;
+
+    ul {
+      width: 100%;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: flex-end;
+      list-style: none;
+
+      li {
+        font-weight: 700;
+        color: white;
+        transition: color 0.3s ease;
+      }
+    }
+  }
+
+  .user-wrapper {
+    flex: 0 0 20%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+  }
+
+  /* ===== FIXED STATE ===== */
+  &.is-fixed {
+    position: fixed;
+    background-color: white;
+
+    .navigator ul li {
+      color: black;
+    }
+  }
+}

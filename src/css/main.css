@@ -1,0 +1,590 @@
+/* base */
+.fz-11 {
+  font-size: 11px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-11 {
+    font-size: 11px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-11 {
+    font-size: 11px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-11 {
+    font-size: 11px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-11 {
+    font-size: 11px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-11 {
+    font-size: 11px;
+  }
+}
+/* base */
+.fz-12 {
+  font-size: 12px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-12 {
+    font-size: 12px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-12 {
+    font-size: 12px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-12 {
+    font-size: 12px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-12 {
+    font-size: 12px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-12 {
+    font-size: 12px;
+  }
+}
+/* base */
+.fz-14 {
+  font-size: 14px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-14 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-14 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-14 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-14 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-14 {
+    font-size: 14px;
+  }
+}
+/* base */
+.fz-16 {
+  font-size: 16px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-16 {
+    font-size: 16px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-16 {
+    font-size: 16px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-16 {
+    font-size: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-16 {
+    font-size: 16px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-16 {
+    font-size: 16px;
+  }
+}
+/* base */
+.fz-18 {
+  font-size: 18px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-18 {
+    font-size: 18px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-18 {
+    font-size: 18px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-18 {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-18 {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-18 {
+    font-size: 18px;
+  }
+}
+/* base */
+.fz-20 {
+  font-size: 20px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-20 {
+    font-size: 20px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-20 {
+    font-size: 20px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-20 {
+    font-size: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-20 {
+    font-size: 20px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-20 {
+    font-size: 20px;
+  }
+}
+/* base */
+.fz-22 {
+  font-size: 22px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-22 {
+    font-size: 22px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-22 {
+    font-size: 22px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-22 {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-22 {
+    font-size: 22px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-22 {
+    font-size: 22px;
+  }
+}
+/* base */
+.fz-24 {
+  font-size: 24px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-24 {
+    font-size: 24px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-24 {
+    font-size: 24px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-24 {
+    font-size: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-24 {
+    font-size: 24px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-24 {
+    font-size: 24px;
+  }
+}
+/* base */
+.fz-26 {
+  font-size: 26px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-26 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-26 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-26 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-26 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-26 {
+    font-size: 26px;
+  }
+}
+/* base */
+.fz-28 {
+  font-size: 28px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-28 {
+    font-size: 28px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-28 {
+    font-size: 28px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-28 {
+    font-size: 28px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-28 {
+    font-size: 28px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-28 {
+    font-size: 28px;
+  }
+}
+/* base */
+.fz-30 {
+  font-size: 30px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-30 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-30 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-30 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-30 {
+    font-size: 30px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-30 {
+    font-size: 30px;
+  }
+}
+/* base */
+.fz-32 {
+  font-size: 32px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-32 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-32 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-32 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-32 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-32 {
+    font-size: 32px;
+  }
+}
+/* base */
+.fz-34 {
+  font-size: 34px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-34 {
+    font-size: 34px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-34 {
+    font-size: 34px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-34 {
+    font-size: 34px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-34 {
+    font-size: 34px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-34 {
+    font-size: 34px;
+  }
+}
+/* base */
+.fz-36 {
+  font-size: 36px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-36 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-36 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-36 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-36 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-36 {
+    font-size: 36px;
+  }
+}
+/* base */
+.fz-46 {
+  font-size: 46px;
+}
+
+/* responsive */
+@media (min-width: 360px) {
+  .xs\:fz-46 {
+    font-size: 46px;
+  }
+}
+@media (min-width: 480px) {
+  .sm\:fz-46 {
+    font-size: 46px;
+  }
+}
+@media (min-width: 768px) {
+  .md\:fz-46 {
+    font-size: 46px;
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:fz-46 {
+    font-size: 46px;
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:fz-46 {
+    font-size: 46px;
+  }
+}
+@font-face {
+  font-family: "Ravi";
+  src: url("../fonts/Ravi/Ravi-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ravi";
+  src: url("../fonts/Ravi/Ravi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ravi";
+  src: url("../fonts/Ravi/Ravi-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ravi";
+  src: url("../fonts/Ravi/Ravi-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ravi";
+  src: url("../fonts/Ravi/Ravi-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Ravi", sans-serif;
+  font-weight: 700;
+}
+
+.myContainer {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.hero-slider {
+  background: red;
+  height: 90vh;
+  position: relative;
+}
+.hero-slider .slide {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero-slider .slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.menu-wrapper {
+  display: flex;
+  background-color: transparent;
+  z-index: 10;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+.menu-wrapper .logo-container {
+  flex: 0 0 20%;
+}
+.menu-wrapper .navigator {
+  flex: 0 0 60%;
+  display: flex;
+}
+.menu-wrapper .navigator ul {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  list-style: none;
+}
+.menu-wrapper .navigator ul li {
+  font-weight: 700;
+  color: white;
+  transition: color 0.3s ease;
+}
+.menu-wrapper .user-wrapper {
+  flex: 0 0 20%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.menu-wrapper {
+  /* ===== FIXED STATE ===== */
+}
+.menu-wrapper.is-fixed {
+  position: fixed;
+  background-color: white;
+}
+.menu-wrapper.is-fixed .navigator ul li {
+  color: black;
+}

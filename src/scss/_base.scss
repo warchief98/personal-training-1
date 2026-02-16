@@ -1,0 +1,29 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Ravi", sans-serif;
+  font-weight: 700;
+}
+.myContainer {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.w-full {
+  width: 100%;
+}
+.d-flex {
+  display: flex;
+}
+
+// COLORS classes
+// .text-white {
+//   color: white;
+// }
