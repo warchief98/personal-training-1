@@ -1,3 +1,5 @@
+@use "../variables";
+
 .menu-wrapper {
   display: flex;
   background-color: transparent;
@@ -6,27 +8,104 @@
   top: 0;
   right: 0;
   width: 100%;
-  transition: background-color 0.3s ease;
+  height: 90px;
+  transition: background-color 0.2s ease;
 
   .logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     flex: 0 0 20%;
+    img {
+      transform: translateY(-22%);
+    }
   }
 
   .navigator {
     flex: 0 0 60%;
     display: flex;
 
+    a {
+      text-decoration: none;
+      font-weight: 500;
+      color: white;
+    }
+
     ul {
       width: 100%;
       display: flex;
       justify-content: space-evenly;
-      align-items: flex-end;
+      align-items: center;
       list-style: none;
-
       li {
-        font-weight: 700;
-        color: white;
-        transition: color 0.3s ease;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 30px;
+        cursor: pointer;
+      }
+      // CONDOTIONAL > .submenu
+      li.has-sub {
+        position: relative;
+
+        > .submenu {
+          position: absolute;
+          display: flex;
+          flex-flow: column;
+          align-items: flex-start;
+          top: 85%;
+          right: 0;
+          min-width: 180px;
+          background: white;
+          list-style: none;
+          opacity: 0;
+          visibility: hidden;
+          transform: translateY(10px);
+          transition: 0.3s ease;
+
+          /* مثلث داخل خود box */
+          &::before {
+            content: "";
+            position: absolute;
+            top: -8px; // درست بالای box
+            right: 20px;
+            width: 0;
+            height: 0;
+            border-left: 8px solid transparent;
+            border-right: 8px solid transparent;
+            border-bottom: 8px solid white;
+
+            opacity: 0;
+            transition: opacity 0.3s ease;
+          }
+
+          li {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 25px;
+            border-bottom: 1px solid variables.$border-color;
+            color: variables.$main-text;
+            &:hover {
+              color: variables.$main-green;
+            }
+            a {
+              color: inherit;
+            }
+          }
+        }
+
+        &:hover > .submenu {
+          opacity: 1;
+          visibility: visible;
+          transform: translateY(0);
+        }
+
+        &:hover > .submenu::before {
+          opacity: 1;
+        }
       }
     }
   }
@@ -42,9 +121,31 @@
   &.is-fixed {
     position: fixed;
     background-color: white;
+    border-bottom: 2px solid variables.$border-color;
+    .navigator ul li a {
+      color: variables.$main-text; // متن مشکی
+
+      &:hover {
+        color: variables.$main-green; // hover سبز
+      }
+    }
 
     .navigator ul li {
       color: black;
     }
+  }
+
+  /* حالت اولیه: منو معمولی */
+  .navigator ul li a {
+    color: white; // متن سفید
+    transition: color 0.2s;
+
+    &:hover {
+      color: white; // hover هم سفید (هیچ تغییری ندارد)
+    }
+  }
+
+  /* حالت وقتی منو fixed شد */
+  &.is-fixed {
   }
 }

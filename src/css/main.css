@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* base */
 .fz-11 {
   font-size: 11px;
@@ -551,26 +552,96 @@ body {
   top: 0;
   right: 0;
   width: 100%;
-  transition: background-color 0.3s ease;
+  height: 90px;
+  transition: background-color 0.2s ease;
 }
 .menu-wrapper .logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   flex: 0 0 20%;
+}
+.menu-wrapper .logo-container img {
+  transform: translateY(-22%);
 }
 .menu-wrapper .navigator {
   flex: 0 0 60%;
   display: flex;
 }
+.menu-wrapper .navigator a {
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+}
 .menu-wrapper .navigator ul {
   width: 100%;
   display: flex;
   justify-content: space-evenly;
-  align-items: flex-end;
+  align-items: center;
   list-style: none;
 }
 .menu-wrapper .navigator ul li {
-  font-weight: 700;
-  color: white;
-  transition: color 0.3s ease;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 30px;
+  cursor: pointer;
+}
+.menu-wrapper .navigator ul li.has-sub {
+  position: relative;
+}
+.menu-wrapper .navigator ul li.has-sub > .submenu {
+  position: absolute;
+  display: flex;
+  flex-flow: column;
+  align-items: flex-start;
+  top: 85%;
+  right: 0;
+  min-width: 180px;
+  background: white;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  /* مثلث داخل خود box */
+}
+.menu-wrapper .navigator ul li.has-sub > .submenu::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 20px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.menu-wrapper .navigator ul li.has-sub > .submenu li {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 25px;
+  border-bottom: 1px solid #eaeaea;
+  color: rgb(68, 68, 68);
+}
+.menu-wrapper .navigator ul li.has-sub > .submenu li:hover {
+  color: #2acd35;
+}
+.menu-wrapper .navigator ul li.has-sub > .submenu li a {
+  color: inherit;
+}
+.menu-wrapper .navigator ul li.has-sub:hover > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.menu-wrapper .navigator ul li.has-sub:hover > .submenu::before {
+  opacity: 1;
 }
 .menu-wrapper .user-wrapper {
   flex: 0 0 20%;
@@ -584,7 +655,27 @@ body {
 .menu-wrapper.is-fixed {
   position: fixed;
   background-color: white;
+  border-bottom: 2px solid #eaeaea;
+}
+.menu-wrapper.is-fixed .navigator ul li a {
+  color: rgb(68, 68, 68);
+}
+.menu-wrapper.is-fixed .navigator ul li a:hover {
+  color: #2acd35;
 }
 .menu-wrapper.is-fixed .navigator ul li {
   color: black;
+}
+.menu-wrapper {
+  /* حالت اولیه: منو معمولی */
+}
+.menu-wrapper .navigator ul li a {
+  color: white;
+  transition: color 0.2s;
+}
+.menu-wrapper .navigator ul li a:hover {
+  color: white;
+}
+.menu-wrapper {
+  /* حالت وقتی منو fixed شد */
 }
