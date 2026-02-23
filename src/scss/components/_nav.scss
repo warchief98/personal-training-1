@@ -9,7 +9,7 @@
   right: 0;
   width: 100%;
   height: 90px;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease-in-out;
 
   .logo-container {
     display: flex;
@@ -62,22 +62,21 @@
           opacity: 0;
           visibility: hidden;
           transform: translateY(10px);
-          transition: 0.3s ease;
+          transition: opacity 0.2s ease-in-out;
 
           /* مثلث داخل خود box */
           &::before {
             content: "";
             position: absolute;
             top: -8px; // درست بالای box
-            right: 20px;
+            right: 35px;
             width: 0;
             height: 0;
             border-left: 8px solid transparent;
             border-right: 8px solid transparent;
             border-bottom: 8px solid white;
-
             opacity: 0;
-            transition: opacity 0.3s ease;
+            transition: opacity 0.2s ease-in-out;
           }
 
           li {
@@ -114,14 +113,28 @@
     flex: 0 0 20%;
     display: flex;
     justify-content: center;
-    align-items: flex-end;
+    align-items: center;
+    gap: 8px;
+  }
+  // ___________icon
+  .icon {
+    width: 35px;
+    height: 35px;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 7px;
+    color: white; // رنگ SVG
+    transition: border-color 0.2s;
+    cursor: pointer;
+    &:hover {
+      border-color: variables.$main-green;
+    }
   }
 
   /* ===== FIXED STATE ===== */
   &.is-fixed {
     position: fixed;
     background-color: white;
-    border-bottom: 2px solid variables.$border-color;
     .navigator ul li a {
       color: variables.$main-text; // متن مشکی
 
@@ -129,9 +142,23 @@
         color: variables.$main-green; // hover سبز
       }
     }
-
     .navigator ul li {
       color: black;
+    }
+    li.has-sub {
+      > .submenu {
+        top: 100% !important;
+        box-shadow: inset 2px 2px 5px variables.$border-color;
+        // border-top: 2px solid;
+        &::before {
+          display: none;
+        }
+      }
+    }
+    // ___________icon
+    .icon {
+      border: 1px solid variables.$border-color;
+      color: black; // رنگ SVG
     }
   }
 

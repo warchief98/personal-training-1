@@ -1,3 +1,4 @@
+@use "./variables";
 *,
 *::before,
 *::after {
@@ -16,8 +17,6 @@ body {
   right: 0;
 }
 
-// ___________
-
 // _________
 
 .w-full {
@@ -26,8 +25,3 @@ body {
 .d-flex {
   display: flex;
 }
-
-// COLORS classes
-// .text-white {
-//   color: white;
-// }
