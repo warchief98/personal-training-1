@@ -3,7 +3,7 @@ import { initHeroSlider } from "./slider.js";
 
 initNavMove();
 
-const slider = initHeroSlider();
+const slider = initHeroSlider(6000);
 // مثال تست
 document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowRight") slider.next();

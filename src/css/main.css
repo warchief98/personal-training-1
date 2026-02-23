@@ -547,11 +547,80 @@ body {
   height: 100%;
   object-fit: cover;
 }
+.hero-slider .slide .animation-1,
+.hero-slider .slide .animation-2,
+.hero-slider .slide .animation-3,
+.hero-slider .slide .animation-4 {
+  position: absolute;
+  width: 150px;
+  height: 100px;
+  background-color: white;
+  opacity: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
 .hero-slider .slide.active {
   opacity: 1;
   pointer-events: auto;
 }
+.hero-slider .slide.active .animation-1 {
+  animation: rightToLeft 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+.hero-slider .slide.active .animation-2 {
+  animation: leftToRight 0.8s ease forwards;
+  animation-delay: 0.8s;
+}
+.hero-slider .slide.active .animation-3 {
+  animation: topToBot 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+.hero-slider .slide.active .animation-4 {
+  animation: botToTop 0.8s ease forwards;
+  animation-delay: 0.8s;
+}
 
+@keyframes rightToLeft {
+  from {
+    left: 100%;
+    opacity: 0;
+  }
+  to {
+    left: 70%;
+    opacity: 1;
+  }
+}
+@keyframes leftToRight {
+  from {
+    left: 0%;
+    opacity: 0;
+  }
+  to {
+    left: 30%;
+    opacity: 1;
+  }
+}
+@keyframes topToBot {
+  from {
+    top: 0%;
+    opacity: 0;
+  }
+  to {
+    top: 30%;
+    opacity: 1;
+  }
+}
+@keyframes botToTop {
+  from {
+    top: 100%;
+    opacity: 0;
+  }
+  to {
+    top: 70%;
+    opacity: 1;
+  }
+}
 .menu-wrapper {
   display: flex;
   background-color: transparent;
@@ -562,6 +631,26 @@ body {
   width: 100%;
   height: 90px;
   transition: background-color 0.2s ease-in-out;
+}
+.menu-wrapper .slider-progress {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 4px;
+  background: transparent;
+  overflow: hidden;
+  z-index: 15;
+}
+.menu-wrapper .slider-progress__bar {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: #eaeaea;
+  opacity: 0.5;
+  transition: width linear;
 }
 .menu-wrapper .logo-container {
   display: flex;
@@ -697,6 +786,9 @@ body {
 .menu-wrapper.is-fixed .icon {
   border: 1px solid #eaeaea;
   color: black;
+}
+.menu-wrapper.is-fixed .slider-progress {
+  display: none;
 }
 .menu-wrapper {
   /* حالت اولیه: منو معمولی */

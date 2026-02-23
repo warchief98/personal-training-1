@@ -17,9 +17,90 @@
       height: 100%;
       object-fit: cover;
     }
+    .animation-1,
+    .animation-2,
+    .animation-3,
+    .animation-4 {
+      position: absolute;
+      width: 150px;
+      height: 100px;
+      background-color: white;
+      opacity: 0;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .animation-1 {
+    }
+    .animation-2 {
+    }
+    .animation-3 {
+    }
+    .animation-4 {
+    }
   }
   .slide.active {
     opacity: 1;
     pointer-events: auto;
+    .animation-1 {
+      animation: rightToLeft 0.8s ease forwards;
+      animation-delay: 0.3s;
+    }
+
+    .animation-2 {
+      animation: leftToRight 0.8s ease forwards;
+      animation-delay: 0.8s;
+    }
+
+    .animation-3 {
+      animation: topToBot 0.8s ease forwards;
+      animation-delay: 0.3s;
+    }
+
+    .animation-4 {
+      animation: botToTop 0.8s ease forwards;
+      animation-delay: 0.8s;
+    }
+  }
+}
+@keyframes rightToLeft {
+  from {
+    left: 100%;
+    opacity: 0;
+  }
+  to {
+    left: 70%;
+    opacity: 1;
+  }
+}
+@keyframes leftToRight {
+  from {
+    left: 0%;
+    opacity: 0;
+  }
+  to {
+    left: 30%;
+    opacity: 1;
+  }
+}
+@keyframes topToBot {
+  from {
+    top: 0%;
+    opacity: 0;
+  }
+  to {
+    top: 30%;
+    opacity: 1;
+  }
+}
+
+@keyframes botToTop {
+  from {
+    top: 100%;
+    opacity: 0;
+  }
+  to {
+    top: 70%;
+    opacity: 1;
   }
 }
