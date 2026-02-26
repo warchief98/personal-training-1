@@ -1,27 +1,8 @@
-@mixin button($bg: $color-1, $color: #fff, $radius: 6px) {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+@use "sass:map";
+@use "variables";
 
-  padding: 0.75rem 1.5rem;
-  background-color: $bg;
-  color: $color;
-
-  border: none;
-  border-radius: $radius;
-  font-weight: 600;
-  cursor: pointer;
-
-  transition:
-    background-color 0.3s ease,
-    transform 0.2s ease;
-
-  &:hover {
-    transform: translateY(-2px);
-    opacity: 0.9;
-  }
-
-  &:active {
-    transform: translateY(0);
+@mixin respond($breakpoint) {
+  @media (min-width: map.get(variables.$breakpoints, $breakpoint)) {
+    @content;
   }
 }

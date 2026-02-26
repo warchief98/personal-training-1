@@ -181,6 +181,10 @@
     .icon {
       border: 1px solid variables.$border-color;
       color: black; // رنگ SVG
+      transition: color 0.2s;
+      &:hover {
+        color: variables.$main-green;
+      }
     }
     .slider-progress {
       display: none;

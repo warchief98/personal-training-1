@@ -1,5 +1,5 @@
 .hero-slider {
-  height: 90vh;
+  height: 95vh;
   position: relative;
   overflow: hidden;
   .slide {
@@ -62,7 +62,18 @@
       animation-delay: 0.8s;
     }
   }
+  .white-ball {
+    position: absolute;
+    background-color: white;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    left: 50%;
+    top: 95%;
+    transform: translateX(-50%);
+  }
 }
+
 @keyframes rightToLeft {
   from {
     left: 100%;

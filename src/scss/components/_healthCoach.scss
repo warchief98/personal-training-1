@@ -1,0 +1,42 @@
+@use "../mixins";
+.health-coach {
+  background-color: white;
+  h2 {
+    text-align: center;
+    padding: 25px 0 60px;
+    position: relative;
+    img {
+      position: absolute;
+      width: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: -25px;
+    }
+  }
+  .box-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    .box {
+      @include mixins.respond(xs) {
+        width: 100%;
+      }
+      @include mixins.respond(md) {
+        width: 50%;
+      }
+      @include mixins.respond(lg) {
+        width: 32%;
+      }
+      @include mixins.respond(xl) {
+        width: 25%;
+      }
+      .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+  }
+}

@@ -466,36 +466,48 @@
 }
 @font-face {
   font-family: "Ravi";
-  src: url("../fonts/Ravi/Ravi-Light.woff2") format("woff2");
+  src: url("../assets/fonts/ravi/Ravi-Light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Ravi";
-  src: url("../fonts/Ravi/Ravi-Regular.woff2") format("woff2");
+  src: url("../assets/fonts/ravi/Ravi-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Ravi";
-  src: url("../fonts/Ravi/Ravi-Medium.woff2") format("woff2");
+  src: url("../assets/fonts/ravi/Ravi-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Ravi";
-  src: url("../fonts/Ravi/Ravi-SemiBold.woff2") format("woff2");
+  src: url("../assets/fonts/ravi/Ravi-SemiBold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Ravi";
-  src: url("../fonts/Ravi/Ravi-Bold.woff2") format("woff2");
+  src: url("../assets/fonts/ravi/Ravi-Bold.woff2") format("woff2");
   font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Tanha";
+  src: url("../assets/fonts/Tanha-FD-WOL.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nikasha";
+  src: url("../assets/fonts/nikasha-Regular.woff") format("woff");
   font-style: normal;
   font-display: swap;
 }
@@ -508,8 +520,7 @@
 }
 
 body {
-  font-family: "Ravi", sans-serif;
-  font-weight: 700;
+  font-family: "Tanha", sans-serif;
 }
 
 .myContainer {
@@ -527,7 +538,7 @@ body {
 }
 
 .hero-slider {
-  height: 90vh;
+  height: 95vh;
   position: relative;
   overflow: hidden;
 }
@@ -579,6 +590,16 @@ body {
 .hero-slider .slide.active .animation-4 {
   animation: botToTop 0.8s ease forwards;
   animation-delay: 0.8s;
+}
+.hero-slider .white-ball {
+  position: absolute;
+  background-color: white;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  left: 50%;
+  top: 95%;
+  transform: translateX(-50%);
 }
 
 @keyframes rightToLeft {
@@ -786,6 +807,10 @@ body {
 .menu-wrapper.is-fixed .icon {
   border: 1px solid #eaeaea;
   color: black;
+  transition: color 0.2s;
+}
+.menu-wrapper.is-fixed .icon:hover {
+  color: #2acd35;
 }
 .menu-wrapper.is-fixed .slider-progress {
   display: none;
@@ -802,4 +827,51 @@ body {
 }
 .menu-wrapper {
   /* حالت وقتی منو fixed شد */
+}
+.health-coach {
+  background-color: white;
+}
+.health-coach h2 {
+  text-align: center;
+  padding: 25px 0 60px;
+  position: relative;
+}
+.health-coach h2 img {
+  position: absolute;
+  width: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -25px;
+}
+.health-coach .box-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+@media (min-width: 360px) {
+  .health-coach .box-container .box {
+    width: 100%;
+  }
+}
+@media (min-width: 768px) {
+  .health-coach .box-container .box {
+    width: 50%;
+  }
+}
+@media (min-width: 1024px) {
+  .health-coach .box-container .box {
+    width: 32%;
+  }
+}
+@media (min-width: 1280px) {
+  .health-coach .box-container .box {
+    width: 25%;
+  }
+}
+.health-coach .box-container .box .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
